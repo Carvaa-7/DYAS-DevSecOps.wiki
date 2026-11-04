@@ -37,9 +37,9 @@ Corre en cada push a `main` y en cada tag `vX.Y.Z`, y también se puede lanzar a
 
 <img width="1912" height="862" alt="Dev28" src="https://github.com/user-attachments/assets/eb6b503a-0039-4017-855d-09d99ba6dd7a" />
 
-El workflow guarda sus reportes como artefactos de la corrida (la corrida #5 generó 7).
+El workflow guarda sus reportes como artefactos de la corrida. La corrida #5 generó siete: `reporte-imagen`, `reporte-sast`, `reporte-sca`, `reporte-secretos`, `reporte-slo`, `reportes-pruebas` y `sbom-imagen`. El `reporte-slo` es el que usa k6 para dejar constancia de los umbrales del SLO.
 
-> **[Dev34]** 
+<img width="1540" height="531" alt="image" src="https://github.com/user-attachments/assets/9d9ae309-8a9f-4d5e-8df3-724cafc8eb12" />
 
 ## dora.yml: métricas DORA
 
@@ -62,7 +62,7 @@ Con el ruleset activo, un PR no se puede fusionar si no cumple. Así se ve un PR
 
 **Nota honesta:** trabajé solo en este taller, y GitHub no deja aprobar el propio Pull Request. Por eso los PR #4 y #9 los fusioné con los 11 checks en verde pero sin la aprobación de otra persona. En un equipo, esa aprobación la daría otro integrante. Los PR de los ejercicios (#5 a #8) sí quedaron bloqueados y los cerré sin fusionar.
 
-> **[Dev32]**
+<img width="1342" height="612" alt="image" src="https://github.com/user-attachments/assets/f82862aa-ee76-4fb3-ba0a-e4a9afeee6da" />
 
 ## Dependabot
 
