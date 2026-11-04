@@ -18,5 +18,5 @@ Construir sobre un servicio de reservas de salas de estudio (Java 21, Spring Boo
 - [Arquitectura verificada](Arquitectura-verificada)
 - [Controles de seguridad](Controles-de-seguridad)
 - [Despliegue](Despliegue)
-- [Reversión](Reversion)
-- [Reflexión final](Reflexion-final)
+- [[Reversión]]
+- [[Reflexión final]]
