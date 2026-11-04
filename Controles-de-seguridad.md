@@ -35,7 +35,7 @@ Agregué una llave de API inventada (`notificaciones.api-key`) en la línea 36 d
 
 Después borré la línea en otro commit y subí el cambio al mismo PR. El check **siguió fallando**: Gitleaks ahora escaneó 12 commits y volvió a encontrar el mismo secreto en el commit `f490b8c`. Aunque el archivo ya no tenga la llave, sigue en el historial de Git, y cualquiera que clone el repositorio puede verla.
 
-![Uploading Dev20.png…]()
+<img width="1570" height="777" alt="image" src="https://github.com/user-attachments/assets/cd304b17-e2a7-4904-ac23-bc767679ff9e" />
 
 
 <img width="1911" height="925" alt="Dev21" src="https://github.com/user-attachments/assets/60ddf91a-6859-42ea-91a4-f8c7851d7da9" />
