@@ -60,8 +60,6 @@ Lo traté como **riesgo aceptado (H-01)** y lo registré en `docs/seguridad.md` 
 
 <img width="1876" height="870" alt="Dev6" src="https://github.com/user-attachments/assets/6ecd7df6-154d-463b-83a7-179ddad3b41a" />
 
-<!-- PENDIENTE: verifica que al descartar la alerta pusiste la misma justificación de docs/seguridad.md (razón "Won't fix"). -->
-
 Para el ejercicio, en el PR #8 borré de `excepciones-sast.txt` la línea del hallazgo H-01. Sin esa excepción registrada, el hallazgo quedó "sin tratar", y falló **SAST (CodeQL)** mientras los otros 9 checks seguían en verde.
 
 <img width="1910" height="852" alt="Dev25" src="https://github.com/user-attachments/assets/47a14bbb-30aa-44de-a587-45aa695ca0a9" />
